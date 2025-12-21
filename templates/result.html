@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendation Result</title>
+</head>
+
+<body style="font-family:Arial;text-align:center;">
+    <h2>Recommended items for "{{ searched }}"</h2>
+
+{% if result %}
+    {% for item in result %}
+        <div style="margin-bottom:20px;">
+            <p>
+                <b>{{ item.name }}</b> — ${{ item.price }}
+            </p>
+
+        <picture>
+           <source srcset="{{ url_for('static', filename='images/' + item.static) }}" type="image/jpeg">
+           <img src="{{ url_for('static', filename='images/' + item.static) }}" alt="{{ item.name }}" width="200">
+        </picture>
+
+        </div> 
+    {% endfor %}
+{% else %}
+    <h3>No matching products found 😢</h3>
+{% endif %}
+
+<br>
+<a href="/">Search Again</a>
+
+
+<hr>
+<h2>You may also like</h2>
+
+{% if recommended %}
+    {% for item in recommended %}
+        <div style="margin-bottom:20px;">
+            <p>
+                <b>{{ item.name }}</b> — ${{ item.price }}
+            </p>
+
+            <img src="{{ url_for('static', filename='images/' + item.image) }}"
+                 width="180"
+                 alt="{{ item.name }}">
+        </div>
+    {% endfor %}
+{% else %}
+    <p>No recommendations available</p>
+{% endif %}
+
+
+</body>
+</html>

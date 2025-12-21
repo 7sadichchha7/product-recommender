@@ -1,0 +1,13 @@
+category,name,price, static, popularity
+laptop,MacBook Air M1,999,macbook.jpg,70
+laptop,Dell Inspiron 15,970,dell_xps.jpeg,65
+laptop,HP Pavilion 14,680, hp.jpg,72
+phone,iPhone 13,799,iphone.jpeg,80
+phone,Samsung S22,850,samsung.jpg,55
+phone,OnePlus 11,650,oneplus.jpeg,70
+headphone,AirPods Pro,249,airpods.jpeg,80
+headphone,Boat 131,15,boat.jpeg,78
+shoes,Nike Air Max,120,nike.jpeg,75
+shoes,Adidas Ultraboost,180,adidas.avif,98
+shoes,New Balance 574,85,new_balance.jpeg,87
+shoes,Reebok Classic,75,reebok.jpeg,77

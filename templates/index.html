@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Product Recommender</title>
+    </head>
+    <body>
+        <h1>Recommendation System</h1>
+        <form action="/recommend" method="POST">
+            <input type="text" name="product_name" placeholder="Enter a product(e.g. laptop)" required>
+            <button>Submit</button>
+        </form>
+    
+
+        <h2>Results for: {{ product }}</h2>
+
+     <ul>
+        {% for item in result %}
+            <li>{{ item }}</li>
+        {% endfor %}
+     </ul>
+    
+    <a href="/">Search Again</a>
+    </body>
+</html>
